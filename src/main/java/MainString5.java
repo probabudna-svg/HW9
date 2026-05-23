@@ -5,7 +5,6 @@ public class MainString5 {
 
     }
 
-
     public static void PrintSentenceReverse (String sentence){
         String [] words = sentence.split(" ");
         for (int i = 0; i < words.length; i++){
